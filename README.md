@@ -2,6 +2,8 @@
 
 Can a model predict pro tennis matches better than the rankings alone? I tested it on 42,989 ATP matches from 2010 to 2025.
 
+**[Explore the interactive Tableau dashboard](https://public.tableau.com/app/profile/shiven.desai/viz/ATPTennisUpsets/Howoftendolower-rankedplayerswinontheATPTour)**
+
 ![Charts](charts.png)
 
 ## Results on 2025, a season the model never saw
